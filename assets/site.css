@@ -185,3 +185,27 @@ h1 .ar{font-size:.6em;color:var(--teal-d);margin-left:12px;font-weight:700}
 .stripphoto{width:150px;aspect-ratio:4/5;object-fit:cover;border-radius:10px;box-shadow:0 8px 20px rgba(27,42,78,.2);flex:none}
 .role{font-family:Inter,sans-serif;font-weight:600;color:var(--teal-d);margin-top:-.4em}
 @media (max-width:600px){.authorstrip{flex-direction:column;align-items:flex-start}}
+.bookform{margin:30px 0;font-family:Inter,sans-serif}
+.bookform fieldset{border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:0 0 20px}
+.bookform legend{font-weight:600;color:var(--navy);padding:0 6px}
+.choices{display:grid;gap:8px}
+.choice{display:flex;gap:10px;align-items:center;padding:10px 12px;border:2px solid var(--line);border-radius:8px;cursor:pointer;font-size:.95rem}
+.choice:has(input:checked){border-color:var(--teal);background:var(--teal-l)}
+.choice input{width:18px;height:18px;accent-color:var(--teal)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+@media (max-width:640px){.grid2{grid-template-columns:1fr}}
+.bookform label{display:flex;flex-direction:column;gap:5px;font-size:.85rem;color:var(--muted)}
+.bookform label.full{margin-top:14px}
+.bookform input:not([type=radio]):not([type=checkbox]),.bookform select,.bookform textarea{font:inherit;font-size:1rem;color:var(--ink);padding:10px 12px;border:2px solid var(--line);border-radius:8px;background:#fff;min-height:44px}
+.bookform input:focus,.bookform select:focus,.bookform textarea:focus{border-color:var(--teal);outline:none}
+.bookform label.consent{flex-direction:row;align-items:flex-start;gap:10px;margin-top:16px;font-size:.88rem;color:var(--ink)}
+.consent input{width:18px;height:18px;margin-top:2px;accent-color:var(--teal);flex:none}
+.hp{position:absolute;left:-9999px}
+.fstatus{font-size:.95rem;min-height:1.4em}.fstatus.ok{color:var(--teal-d);font-weight:600}.fstatus.err{color:#b3261e}
+.top nav a[href="register.html"]{background:var(--amber);color:#1b1405;font-weight:600}
+.top nav a[href="register.html"]:hover{background:#e99d36;color:#1b1405}
+.bookform label.choice{flex-direction:row;align-items:center;color:var(--ink);font-size:.95rem}
+.brand b{white-space:nowrap}
+.top nav a{padding:8px 9px}
+@media (max-width:1180px){.menu{display:block}.top nav{display:none;position:absolute;left:0;right:0;top:64px;background:var(--navy);flex-direction:column;padding:8px 16px 16px}.top nav.open{display:flex}}
+.choice input{flex:none}
