@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>sending</title><body>Sending images…<script>
+(async()=>{const names=(location.hash.slice(1)||'').split(',').filter(Boolean);
+for(const n of names){const b=await (await fetch(n)).blob();(window.opener||window.parent).postMessage({name:n,blob:b},'*');}
+document.body.textContent='Done: '+names.length+(window.opener?' (opener)':' (no opener)');})();
+</script>
